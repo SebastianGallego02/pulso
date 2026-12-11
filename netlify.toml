@@ -1,0 +1,43 @@
+# Configuración de despliegue en Netlify (https://docs.netlify.com/configure-builds/file-based-configuration/)
+
+[build]
+  # Type-check + build de producción (genera también el service worker y los iconos de la PWA).
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# SPA: cualquier ruta (/rutinas/123, /historial…) sirve index.html y el router de Vue decide.
+# Netlify sirve primero los archivos que existen (assets, sw.js, imágenes), así que no los tapa.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# El service worker y el manifest nunca se cachean: así los usuarios reciben las versiones nuevas.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+    Cache-Control = "no-cache"
+
+# Los archivos de /assets llevan hash en el nombre: se pueden cachear para siempre.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cabeceras de seguridad básicas para todo el sitio.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

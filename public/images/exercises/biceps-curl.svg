@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Curl de bíceps">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EEFF"/><stop offset="1" stop-color="#E5EEFF"/></linearGradient></defs>
+<rect width="120" height="120" fill="url(#bg)"/>
+<circle cx="96" cy="20" r="34" fill="#FFFFFF" opacity=".55"/>
+<line x1="6" y1="105.5" x2="114" y2="105.5" stroke="#CCC3D8" stroke-width="2" stroke-linecap="round"/>
+<polyline points="60,62 57,82 57,103" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><polyline points="58,32 56,48 56,64" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><circle cx="60" cy="62" r="5.5" fill="#3F465C"/><polyline points="60,30 60,62" fill="none" stroke="#7C3AED" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="20" r="7" fill="#2B2140"/><polyline points="60,62 63,82 63,103" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="62,32 62,50 76,40" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(78 38) rotate(-60)"><rect x="-7" y="-1.5" width="14" height="3" rx="1.5" fill="#565E74"/><rect x="-9" y="-5" width="5" height="10" rx="2" fill="#3F465C"/><rect x="4" y="-5" width="5" height="10" rx="2" fill="#3F465C"/></g>
+</svg>

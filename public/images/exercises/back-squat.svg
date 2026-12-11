@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sentadilla trasera">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EEFF"/><stop offset="1" stop-color="#E5EEFF"/></linearGradient></defs>
+<rect width="120" height="120" fill="url(#bg)"/>
+<circle cx="96" cy="20" r="34" fill="#FFFFFF" opacity=".55"/>
+<line x1="6" y1="105.5" x2="114" y2="105.5" stroke="#CCC3D8" stroke-width="2" stroke-linecap="round"/>
+<circle cx="58" cy="46" r="12" fill="#3F465C"/><circle cx="58" cy="46" r="7.4399999999999995" fill="none" stroke="#D2BBFF" stroke-width="1.5" opacity=".6"/><circle cx="58" cy="46" r="2.64" fill="#D2BBFF"/><polyline points="50,80 74,84 62,103" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><polyline points="64,46 54,54 60,44" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><circle cx="50" cy="80" r="5.5" fill="#3F465C"/><polyline points="66,45 50,80" fill="none" stroke="#7C3AED" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="36" r="7" fill="#2B2140"/><polyline points="50,80 78,84 66,103" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="64,46 56,56 62,44" fill="none" stroke="#2B2140" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
